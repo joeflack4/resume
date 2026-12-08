@@ -3,6 +3,23 @@
 ## Set up
 - Install pandoc (MacOS, can do: `brew install pandoc`)
 
+### Windows
+1. Install pandoc and make:
+   ```
+   winget install --id JohnMacFarlane.Pandoc -e
+   winget install --id ezwinports.make -e
+   ```
+2. Close your terminal and open a new Git Bash window, so that both are found. Check with `pandoc --version` and `make --version`.
+3. Run builds from Git Bash (the makefile uses Unix commands such as `mv`):
+   ```bash
+   make all -B
+   ```
+
+To run the tests, you also need Python. Set `PYTHONUTF8=1`, or the test script crashes when printing symbols:
+```bash
+PYTHONUTF8=1 make test
+```
+
 ## Quick start
 - `make all -B`: Output all templates
 

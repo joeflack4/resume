@@ -4,7 +4,12 @@ default--top-n-projects-statements html-canonical--top-n-projects-statements \
 html-stackoverflow--statements-only--top-n-projects-statements html-stackoverflow--top-5-project-details-only \
 html-canonical--top-5-project-details-only html-stackoverflow-no-project-details test
 
+# Windows make reads names in the ANSI code page, not UTF-8, so there 'é' must be the single byte \351
+ifeq ($(OS),Windows_NT)
+FILENAME_STUB:=$(shell printf 'Joe-Flack-R\351sum\351')
+else
 FILENAME_STUB=Joe-Flack-Résumé
+endif
 N?=5
 
 # todo: make sure that html and docx commands represent all the variations in the body of the 'default' command

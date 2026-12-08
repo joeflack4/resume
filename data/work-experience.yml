@@ -23,6 +23,8 @@ work-experience:
     - name: Infra
       sub: [ AWS, Terraform ]
     - PostgreSQL
+    - Snowflake
+    - Redshift
     - Playwright
     - GoCD
     - Buildkite
