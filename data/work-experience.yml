@@ -1,49 +1,71 @@
 work-experience:
-  # TODO: clear all todos below
   - job: "Judi Health"
     title: Senior Software Engineer
     url: judi.health
     startDate: 2026/01
     endDate: 2026/12
     summary: >
-      TODO
+      Developed software for third-party health benefits administration, with features such as benefits enrollment, 
+      eligibility determination, management tools for health care plans, funds, cardholders, etc. Also developed 
+      features specific to labor union admin use cases, such as collective agreement contracts, employer management, 
+      time reporting, invoicing, and payment processing.
     skills:
     - Python
     - React
+    - Terraform
+    - PostgreSQL
     - Full Stack
     all-skills:
     - name: Python
-      sub: [ FastAPI, SQLAlchemy ]
+      sub: [ Flask, SQLAlchemy ]
     - name: JavaScript / Frontend
       sub: [ React, TypeScript ]
     - name: Infra
       sub: [ AWS, Terraform ]
     - PostgreSQL
     - Playwright
-    - uv
     - GoCD
     - Buildkite
     - Harness
+    - PagerDuty
+    - Jira
+    - uv
+    - ty
+    - ruff
+    - prettier
+    - Stripe
     statements:
-      - Full ownership of tickets...
-      - Independent projects
-      - reviews
-      - coordinate w/ QA and design?
+      - Full ownership of development work from ideation to production.
+      - Interfaced with client directly as the lead on complex data ingestion for product migration.
+      - Led and collaborated on several independent projects, such as dynamic sandbox environments for every pull request.
+      - Proactively created Playwright test gap tooling and visualization, unlocking test coverage increase by at least 4x.
+      - Guided team on implementing a much more capable ticketing system, breaking bottelnecks and increasing team productivity by ~20%.
+      - Coordinated with QA, design, project management, and performed thorough dev code reviews for which I was highly lauded.
+#      - Troubleshooted in various environments
     projects:
+    - name: Application development
+      statements:
+        - Standard day-to-day work involved full stack engineering
+    - name: Lead of data ingest project
+      statements:
+      - Interfaced with clients directly to handle product migration, integration, and sync efforts.
+      - Harmonized complex, poorly documented data models.
     - name: Testing coverage interactive UI
       statements:
-      - gap analysis
-      - coverage tooltip
-      - highlight gaps
-    - name: Sandbox environments for every pull request
+      - Developed a tool to analyze Playwright test gaps across all teams.
+      - Ideated on implementations, including a dashboard, a popup tool to display page-level information, and a UI overlay to color-highlight different components to reflect coverage strength.
+      - Kicked off efforts to increase team's test coverage by at least 4x.
+    - name: Sandbox environments
       statements:
-      - todo
-    - name: think about various AI ones
+      - Implemented a system that spawned a sandbox VM on every pull request, allowing the changes made in that PR to be accessed and QA'ed easily.
+    - name: Agentic & context engineering
       statements:
-      - todo
-    - name: think about any others. do a brain dump of logseq while im doing this
+      - Authored and co-authored skills such as augmented planning, code review, documentation maintenance, and analytics.
+      - Authored documentation and dynamic context, allowing devs to use Claude Code more capably, reliably, and token efficiently.
+    - name: Kanban migration
       statements:
-      - todo
+      - Guided team on implementing a much more capable ticketing system, breaking bottelnecks and increasing team productivity in terms of point velocity by ~20%.
+#    - name: to-do: think about any others. do a brain dump of logseq while im doing this
 
   - job: Genonaut
     title: Founder
