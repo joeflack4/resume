@@ -42,6 +42,18 @@ Edit content in `content/` and profile data in `data/meta.yml`.
 - `make all -B`: Output all templates
 - See: Makefile for commands for specific HTML, DOCX representations, etc.
 
+### Skills
+`/customize-from-job-postings` is a Claude Code skill (runs on Opus) that tailors the résumé to job postings. Put the 
+posting text files in `notes/_private/job-postings/` and run it. For each unprocessed posting (anything outside 
+`_done/`), it customizes the résumé content (usually `data/work-experience.yml`), rebuilds with `make all -B`, writes a 
+cover letter to `output/cover-letter.txt`, and commits the changes and outputs to a new branch, without pushing. It also 
+copies the outputs and changed source files to `output/_private/customized-from-job-postings/`, then moves the posting to 
+`_done/`. Branches and folders are named after the posting's filename and relative path, with special characters 
+replaced.
+
+Note, the name of the job posting will generally be the same as the email that first included the posting, or otherwise
+the page title on the web.
+
 ## Understanding the Pandoc pipeline
 ### Canonical directories
 ```
