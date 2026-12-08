@@ -1,4 +1,50 @@
 work-experience:
+  # TODO: clear all todos below
+  - job: "Judi Health"
+    title: Senior Software Engineer
+    url: judi.health
+    startDate: 2026/01
+    endDate: 2026/12
+    summary: >
+      TODO
+    skills:
+    - Python
+    - React
+    - Full Stack
+    all-skills:
+    - name: Python
+      sub: [ FastAPI, SQLAlchemy ]
+    - name: JavaScript / Frontend
+      sub: [ React, TypeScript ]
+    - name: Infra
+      sub: [ AWS, Terraform ]
+    - PostgreSQL
+    - Playwright
+    - uv
+    - GoCD
+    - Buildkite
+    - Harness
+    statements:
+      - Full ownership of tickets...
+      - Independent projects
+      - reviews
+      - coordinate w/ QA and design?
+    projects:
+    - name: Testing coverage interactive UI
+      statements:
+      - gap analysis
+      - coverage tooltip
+      - highlight gaps
+    - name: Sandbox environments for every pull request
+      statements:
+      - todo
+    - name: think about various AI ones
+      statements:
+      - todo
+    - name: think about any others. do a brain dump of logseq while im doing this
+      statements:
+      - todo
+
   - job: Genonaut
     title: Founder
     url: github.com/joeflack4/genonaut
