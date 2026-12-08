@@ -1,5 +1,5 @@
 #!/bin/sh
-# Print every HTML file under output/ to output/pdf/ (same relative paths), using headless Chrome, Edge, or Chromium.
+# Print every HTML file under output/ (except _private/) to output/pdf/ (same relative paths), using headless Chrome, Edge, or Chromium.
 # Set BROWSER=/path/to/browser to choose a specific one.
 set -eu
 cd "$(dirname "$0")/.."
@@ -37,7 +37,7 @@ native() {
 root=$(native "$PWD")
 profile_native=$(native "$profile")
 
-find output -name '*.html' ! -path 'output/pdf/*' | while IFS= read -r html; do
+find output -name '*.html' ! -path 'output/pdf/*' ! -path '*/_private/*' | while IFS= read -r html; do
   rel=${html#output/}
   pdf="output/pdf/${rel%.html}.pdf"
   mkdir -p "$(dirname "$pdf")"

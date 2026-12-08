@@ -16,9 +16,15 @@ Use a separate sub-agent (model: opus) for each posting. Run them one at a time,
 and wait for each to finish before starting the next. Give each one the posting
 path and all the steps in this skill.
 
+**Rules (pass these to each sub-agent)**
+- Never invent experience, skills, titles, dates or metrics. Only reword, reorder, emphasize or trim what's true.
+- Commented-out content is truthful; feel free to activate it where it helps.
+- When copying outputs, skip `_private/` and `variations/`. PDFs go in a `pdf/` subfolder.
+- Switch back to `main` when done.
+
 ## For each posting, create:
 ### 1) Create custom resume content
-Probably will only need to update `work-experience.yml`; use your judgement
+Probably will only need to update `work-experience.yml`, maybe `meta.yml`; use your judgement
 
 Then run `make all -B`
 
