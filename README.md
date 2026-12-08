@@ -20,6 +20,17 @@ To run the tests, you also need Python. Set `PYTHONUTF8=1`, or the test script c
 PYTHONUTF8=1 make test
 ```
 
+### PDF
+PDFs are printed by headless Chrome, Edge, or Chromium; there's nothing else to install. Windows already has Edge; on 
+Mac, install Chrome if you have none of these.
+
+- `make pdf` prints every HTML file in `output/` to `output/pdf/` (ignored by git). `make all` does this too.
+- Browser not found, or want a different one: `BROWSER="/path/to/browser" make pdf`
+- `Failed to create ...pdf` or "Permission denied": close the PDF if it's open in a viewer, then retry.
+- Layout is controlled by the `@media print` / `@page` rules in `templates/html-stackoverflow/*.css`. After CSS 
+changes, run `make all -B` so the HTML is rebuilt.
+- Output can differ slightly between Windows and Mac, because installed fonts differ.
+
 ## Quick start
 - `make all -B`: Output all templates
 

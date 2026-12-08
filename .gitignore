@@ -68,7 +68,10 @@ yarn-debug.log*
 yarn-error.log*
 
 # LLM
-.claude/
+# .claude/
 
 # Test
 frontend/playwright-report/index.html
+
+# More
+*.pdf

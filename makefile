@@ -2,7 +2,7 @@
 docx-from-html docx-from-html-via-pandoc docx-from-html-via-libre-office default all-unstable \
 default--top-n-projects-statements html-canonical--top-n-projects-statements \
 html-stackoverflow--statements-only--top-n-projects-statements html-stackoverflow--top-5-project-details-only \
-html-canonical--top-5-project-details-only html-stackoverflow-no-project-details test
+html-canonical--top-5-project-details-only html-stackoverflow-no-project-details test pdf
 
 # Windows make reads names in the ANSI code page, not UTF-8, so there 'é' must be the single byte \351
 ifeq ($(OS),Windows_NT)
@@ -24,6 +24,7 @@ default:
 	#$(MAKE) html-stackoverflow--statements-only -B
 	$(MAKE) html-stackoverflow--top-5-project-details-only -B
 	$(MAKE) html-stackoverflow-no-project-details -B
+	$(MAKE) pdf
 
 
 
@@ -154,3 +155,7 @@ docx: docx-from-template docx-from-html
 test:
 	@echo "Running output variant tests..."
 	@python tests/run_tests.py
+
+# PDF: prints all HTML files in output/ to output/pdf/
+pdf:
+	sh scripts/html-to-pdf.sh
