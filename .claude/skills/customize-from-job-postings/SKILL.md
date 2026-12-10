@@ -70,3 +70,7 @@ output:
 Drop the `.txt` extension from branch and folder names.
 
 Be cognizant of special chars.
+
+## Nuances
+### Variations
+Job-level bullets in `work-experience.yml` only render in the no-project-details variant; the other variants render only project-level bullets, so put content you want visible under a project and check the built HTML.

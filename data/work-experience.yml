@@ -245,7 +245,7 @@ work-experience:
       - Full ownership of solo-dev zero to one project, including idea conception, architecture design, and implementation.
       - Backend in Python using 2 FastAPI services - DB API and chat service.
       - Chat service using open source models (e.g. Qwen2.5-7B-Instruct), using RAG to interface with Mongo, and routing to use internally deployed model or Hugging Face cloud. Using torch, transformers, and accelerate, as well as llama-cpp-python for CPU-based GGUF models.
-      - Data layer Mongo DB for synhetic patient data / mock EHR.
+      - Data layer Mongo DB for synthetic patient data / mock EHR.
       - Modern frontend using React, TypeScript, Vite, and Tailwind. Pages for chatbot queries, and user data and history.
       - Infrastructure on AWS, using Terraform for IaC. Compute using EKS (Elastic Kubernetes Service) running services with ECR for Docker image storage. S3 for serving static React/Vite frontend with CloudFront CDN and OAI. S3 also with DynamoDB for Terraform state. Networking using Custom VPC, subnets, and gateways. Kubernetes using deployments, services load balancing, ConfigMaps, Secrets, and HPAs (Horizontal Pod Autoscalers). Security & Access with IAM role. EBS PVC for LLM model caching. MongoDB Atlas (managed cloud database) as the only non-AWS piece.
 
@@ -313,7 +313,7 @@ work-experience:
 #    - Modeled data for both OLTP and OLAP applications, including star and, to a lesser extent, snowflake designs, denormalized analytical tables, and performance-tuned transactional schemas.
 #    - Leveraged Amazon Redshift for warehousing and analyzing large healthcare datasets supporting academic and clinical research.
     # As needed: FHIR
-#    - Developed and maintained HAPI FHIR server serving content used by partner researchers, and lead evelopment on associated novel OMOP to FHIR tooling & ingest pipeline.
+#    - Developed and maintained HAPI FHIR server serving content used by partner researchers, and lead development on associated novel OMOP to FHIR tooling & ingest pipeline.
     projects:
 
     - name: TermHub
@@ -443,7 +443,7 @@ work-experience:
       - "Architected multi-repository approach for division of responsibilities: OMOP to OWL tooling, OWL to FHIR tooling, SSSOM to FHIR tooling, web server, source-specific ingests, content store, and public facing website."
       - Full ownership over architecture and development of novel tooling OMOP to OWL/FHIR, OWL to FHIR, SSSOM to FHIR.
       - Full ownership of data processing / ingest pipelines and libraries in Python.
-      - Maintained Java-based (Spring Boot) FHIR server called HAPI, using DOcker on Ubuntu VM on Azure.
+      - Maintained Java-based (Spring Boot) FHIR server called HAPI, using Docker on Ubuntu VM on Azure.
       - Co-developed custom web server extensions.
 
 
