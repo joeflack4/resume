@@ -75,3 +75,4 @@ frontend/playwright-report/index.html
 
 # More
 *.pdf
+.claude/settings.local.json

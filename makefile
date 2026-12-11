@@ -2,7 +2,7 @@
 docx-from-html docx-from-html-via-pandoc docx-from-html-via-libre-office default all-unstable \
 default--top-n-projects-statements html-canonical--top-n-projects-statements \
 html-stackoverflow--statements-only--top-n-projects-statements html-stackoverflow--top-5-project-details-only \
-html-canonical--top-5-project-details-only html-stackoverflow-no-project-details test pdf
+html-canonical--top-5-project-details-only html-stackoverflow-no-project-details test pdf pdf-extended extended
 
 # Windows make reads names in the ANSI code page, not UTF-8, so there 'é' must be the single byte \351
 ifeq ($(OS),Windows_NT)
@@ -15,7 +15,13 @@ N?=5
 # todo: make sure that html and docx commands represent all the variations in the body of the 'default' command
 all-unstable: html docx
 
-all: default
+all:
+	@echo "Building all of the standard resume templates (excludes variations)."
+	@echo "To create variations as well, use 'make extended'."
+	$(MAKE) default
+
+# Standard outputs plus the variations under output/variations/
+extended: default pdf-extended
 
 # todo: remove the statements only one
 default:
@@ -159,3 +165,7 @@ test:
 # PDF: prints all HTML files in output/ to output/pdf/
 pdf:
 	sh scripts/html-to-pdf.sh
+
+# PDF: prints only the HTML files in output/variations/
+pdf-extended:
+	sh scripts/html-to-pdf.sh extended
